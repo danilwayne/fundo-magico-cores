@@ -1,0 +1,21 @@
+@media (max-width: 768px) {
+
+    /* max-width aplica esse regra do pix ativando sobrescrevendo a dimensão da tela*/
+    .header.h1 {
+        font-size: 32px;
+    }
+
+    .subtitle,
+    .card-header {
+        /* posso utiliza do seletores separando por , */
+        font-size: 16px;
+    }
+
+    .code-grid {
+        flex-direction: column;
+    }
+
+    .code-card {
+        width: 100%; 
+    }
+}

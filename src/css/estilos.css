@@ -1,0 +1,142 @@
+body {
+    color: #ffffff;
+    background: url(../imagens/bg.JPG)no-repeat center center fixed; /* no-repeat evita repetição mais fica em branco */
+    background-size: cover; /*cover vai cobrir*/
+    font-family: "Roboto Mono", monospace;
+    line-height: 1.4;
+    padding: 32px 24px;
+
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 48px;
+    z-index: 99;
+
+}
+
+.header h1 {
+    margin-bottom: 16px;
+    font-size: 48px;
+
+}
+
+.subtitle {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 19, 2px;
+    max-width: 700px;
+    margin: 0 auto;
+    /* serve para centralizar*/
+}
+
+.container {
+    max-width: 1024px;
+    margin: 0 auto;
+    position: relative;
+    /* estudar sobre position */
+    z-index: 99;
+
+}
+
+.card {
+    background-color: rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    /* solid seria borda */
+    border-radius: 16px;
+    /* border-radius seria para arredondar*/
+    padding: 32px;
+    /* padding espaçamento para desgrudar o contéudo da borda */
+    margin-bottom: 32px;
+
+}
+
+.card-header {
+    text-align: center;
+    margin-bottom: 32px;
+    font-size: 20.8px;
+}
+
+.form-group textarea {
+    background-color: rgba(255, 255, 255, 0.05);
+    color: #ffffff;
+    width: 100%;
+    min-height: 120px;
+    padding: 16px;
+    border: 1px solid #474646;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.form-group textarea:focus {
+    outline: none;
+    border-color: #a655f7;
+
+}
+
+.form-group textarea::placeholder {
+    color: #a19e9e;
+}
+
+.form-group .btn-magic {
+    width: 100%;
+    padding: 16px 32px;
+    background: linear-gradient(90deg, #a655f7 0%, #ff80aa 100%);
+    /* gradiente linear */
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    /* arredondar bordas*/
+    font-size: 17.6px;
+    /* aumentar o tamanho da fonte */
+    font-weight: 600;
+    /* peso da fonte*/
+    cursor: pointer;
+    /* botar um cursor - botar uma maozinha*/
+    transition: all 0.3s ease;
+    /* transição */
+}
+
+.form-group .btn-magic:hover {
+    transform: translateY(-2px);
+    /* eixo vertical ele vai subir 2px */
+}
+
+.preview-card {
+    /* mostra ou esconder */
+    display: none;
+}
+
+.code-grid {
+    /* flex box posicionar elementos alinha posso mexer nos filhos usando o pai */
+    display: flex;
+    /* flex-direction: row- linha ou column(coluna);   */
+    gap: 24px;
+    /* espaçamento */
+}
+
+.code-card {
+    background-color: #21242a;
+    border: 1px solid #ffffff33;
+    border-radius: 16px;
+    padding: 24px;
+    width: 50%;
+}
+
+.code-title {
+    font-size: 20px;
+    margin-bottom: 16px;
+}
+
+.code-block {
+    background-color: #0a0c10;
+    color: #5eead4;
+    border-radius: 8px;
+    padding: 16px;
+    font-size: 14px;
+
+    white-space: pre-wrap;
+    /* manter o comportamento do pre normal mas permitir a quebra de uma linha*/
+    word-wrap: break-word;
+    /* se existir palavras muito grandes o navegador quebra a palvra para não estourar o conteiner . extensao do google:Resposive Viewer*/
+}
